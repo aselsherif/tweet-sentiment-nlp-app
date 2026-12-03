@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+saved_models/bert_sentiment_model/training_args.bin
